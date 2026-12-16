@@ -48,8 +48,8 @@
     "height": 4191
   },
   "meetviro-com": {
-    "title": "Viro | The AI Revenue system that does the work for you",
-    "description": "Viro follows up, updates your records, and moves every deal forward, automatically, before, during, and after every meeting.",
+    "title": "Viro: the AI-native CRM that works every deal until it's signed",
+    "description": "Viro is the AI-native CRM that replaces HubSpot and Salesforce. After every call the follow-up and proposal are ready, and you approve it all with one word.",
     "width": 1440,
     "height": 8000
   },
@@ -81,7 +81,7 @@
     "title": "Ayodeji Anifowose | Lead Pastor, RCCG, Arise Church.",
     "description": "Ayodeji Anifowose is an author, content creator, training facilitator, certified Life/ Marriage coach and Pastor. He holds a bachelor's degree in Economics and is also a young minister of God, determined to continually groom world changers and teach people the undiluted word of God. As a content creator and marriage counselor, he runs a YouTube channel called Great Father, Great Husband.Though he has been in ministry for many years, he accepted God’s call as the Lead Pastor at RCCG, Arise Church, Riverside, California in 2022. As part of his calling, gifting and experience, he's using every opportunity given to open the eyes of the body of Christ. In this current digital age, one of his goals is to maximize social media to propagate the gospel of Jesus Christ. He has a special calling to groom boys into becoming the men God has called them to be. He loves people and is enthusiastic about making an impact in the lives of everyone he meets. Ayodeji Anifowose is also a songwriter and has released three songs as a blessing to the world. The songs are available on all digital platforms. He's blessed with a wonderful wife, Opeyemi and three lovely daughters Esther, Ayomide and Imole.",
     "width": 1440,
-    "height": 4711
+    "height": 4686
   },
   "omojolagbegeriaticcare-org": {
     "title": "Home | Omojolagbe Geriatric Care Foundation",
@@ -112,5 +112,17 @@
     "description": "Osmosis",
     "width": 1440,
     "height": 7068
+  },
+  "sparkpayhq-com": {
+    "title": "SparkPay — payroll, income tax and remittances on autopilot",
+    "description": "SparkPay disburses salaries, calculates income tax, and remits pension and statutory contributions on time, every month.",
+    "width": 1440,
+    "height": 900
+  },
+  "myvaultly-app": {
+    "title": "Vaultly · Save. Transfer. Pay.",
+    "description": "Vaultly by PayLab. Manage money, save toward goals, pay bills and access cards, all from one place.",
+    "width": 1440,
+    "height": 8000
   }
 }
