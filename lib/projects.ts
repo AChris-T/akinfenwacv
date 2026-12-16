@@ -7,7 +7,7 @@ export type Project = {
 export const projects: Project[] = [
   { url: "https://app.meetviro.com/signin", category: "Web Apps" },
   { url: "https://meetviro.com", category: "Websites" },
-  { url: "https://sparkpay.ng", category: "Web Apps" }, 
+  { url: "https://sparkpayhq.com", category: "Web Apps" }, 
   { url: "http://everlastinghills.church", category: "Web Apps" },
   { url: "https://www.osmosiscoaching.org/", category: "Websites" },
   { url: "https://www.viridisgreen.co.uk", category: "Websites" },
